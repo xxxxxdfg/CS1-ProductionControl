@@ -1,0 +1,6 @@
+dist/
+*.dll
+*.exe
+*.cfg
+*.log
+out/
